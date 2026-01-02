@@ -1,0 +1,20 @@
+/* FORCE BACKGROUND WITH BOOTSTRAP */
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4f46e5, #9333ea) !important;
+}
+
+/* HERO BACKGROUND */
+.hero-section {
+    background: linear-gradient(120deg, #1e3a8a, #7c3aed);
+}
+
+/* Improve Cards */
+.card {
+    border-radius: 18px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+}
